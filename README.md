@@ -1,16 +1,17 @@
 <div align="center">
 
-<img src="./assets/banner.png" alt="Exvaxo" width="100%" />
+<img src="./assets/banner.jpeg" alt="Exvaxo" width="100%" />
 
 ### Built to work. Designed to disappear.
 
 Practical software and infrastructure for everyday teams — local-first where privacy matters, reliable where scale counts.
 
-<p>
-  <a href="https://apps.exvaxo.com"><img src="https://img.shields.io/badge/Website-apps.exvaxo.com-0f172a?style=for-the-badge" alt="Website"></a>
-  <a href="https://github.com/HyeExvaxo/corvus/releases"><img src="https://img.shields.io/badge/Corvus-Download-16a34a?style=for-the-badge" alt="Corvus Releases"></a>
-  <a href="https://myaccount.exvaxo.com"><img src="https://img.shields.io/badge/Account-Sign%20In-1e293b?style=for-the-badge" alt="Account"></a>
+<p align="center">
+  <a href="https://apps.exvaxo.com"><img src="https://img.shields.io/badge/Website-exvaxo.com-161b22?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"></a>
+  <a href="https://github.com/HyeExvaxo/corvus/releases"><img src="https://img.shields.io/badge/Corvus-Releases-ff5a4c?style=flat-square&logo=github&logoColor=white" alt="Corvus Releases"></a>
+  <a href="https://myaccount.exvaxo.com"><img src="https://img.shields.io/badge/Account-Portal-21262d?style=flat-square&logo=keycdn&logoColor=white" alt="Account"></a>
 </p>
+
 
 </div>
 
@@ -33,5 +34,5 @@ Practical software and infrastructure for everyday teams — local-first where p
 ---
 
 <p align="center">
-  <sub>Exvaxo · <a href="https://apps.exvaxo.com">apps.exvaxo.com</a> · <a href="https://github.com/HyeExvaxo/corvus/discussions">Discussions</a></sub>
+  <sub>Exvaxo · <a href="https://exvaxo.com">exvaxo.com</a> · <a href="https://github.com/HyeExvaxo/corvus/discussions">Discussions</a></sub>
 </p>
