@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="../assets/banner.jpeg" alt="Exvaxo" width="100%" />
+<img src="../assets/banner github.jpeg" alt="Exvaxo" width="100%" />
 
 ### Built to work. Designed to disappear.
 
